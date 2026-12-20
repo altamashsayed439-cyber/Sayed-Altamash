@@ -60,9 +60,8 @@ header {
 .hero h1 {
     font-size: 38px;
 }
-
 .hero h1 span {
-    color: #ea580c;
+    color: #9a3412;
 }
 
 .hero h2 {
@@ -75,7 +74,7 @@ header {
 
 .btn {
     display: inline-block;
-    background: #ea580c;
+    background: #9a3412;
     color: white;
     padding: 12px 25px;
     text-decoration: none;
@@ -121,7 +120,7 @@ header {
 }
 
 .project-card h3 {
-    color: #ea580c;
+    color: #9a3412;
     margin-bottom: 15px;
 }
 
@@ -140,7 +139,7 @@ header {
 }
 
 .project-btn:hover {
-    background: #ea580c;
+    background: #9a3412;
 }
 
 /* Contact */
